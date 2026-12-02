@@ -4,7 +4,7 @@ A static personal website for Lixiang Yan, designed for GitHub Pages.
 
 ## Current status
 
-The site has a light Tsinghua purple-and-gold design. Its research, funding, publications, teaching, talks, service, and awards were updated from the latest local faculty CV in December 2026. The funding section also retains two commissioned projects from the previous website.
+The site uses the earlier light Tsinghua purple-and-gold layout. Its research, funding, publications, teaching, talks, service, and awards were updated from the latest local faculty CV in December 2026. The funding section also retains two commissioned projects from the previous website.
 
 ## Key files
 
