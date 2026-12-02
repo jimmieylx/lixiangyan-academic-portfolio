@@ -6,3 +6,8 @@
 !script.js
 !profile.png
 !Lixiang Yan - Faculty CV.pdf
+!assets/
+assets/*
+!assets/demos/
+assets/demos/*
+!assets/demos/*.jpg
