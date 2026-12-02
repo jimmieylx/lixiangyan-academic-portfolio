@@ -1,16 +1,19 @@
-# Lixiang Yan Academic Portfolio
+# Lixiang Yan academic portfolio
 
-Static personal academic portfolio for Dr Lixiang Yan, hosted as a GitHub Pages project site using HTML, CSS and JavaScript.
+A static personal website for Lixiang Yan, designed for GitHub Pages.
 
-## Featured research resource
+## Current status
 
-**Agentivism — A Learning Theory for the Age of Artificial Intelligence**:
-https://jimmieylx.github.io/lixiangyan-academic-portfolio/agentivism/
+The site has a light Tsinghua purple-and-gold design. Its research, funding, publications, teaching, talks, service, and awards were updated from the latest local faculty CV in December 2026. The funding section also retains two commissioned projects from the previous website.
 
-The companion website explains the four mechanisms and six empirical propositions proposed in Yan and Gašević (2026), *Computers and Education: Artificial Intelligence*, 11, 100684. Journal article: https://doi.org/10.1016/j.caeai.2026.100684
+## Key files
 
-Source: [agentivism/](agentivism/)
+- [Website](index.html), [styles](styles.css), and [navigation script](script.js)
+- [Agentivism companion page](agentivism/) and [sitemap](sitemap.xml)
+- [Downloadable CV](Lixiang%20Yan%20-%20Faculty%20CV.pdf)
+- Local source: `Lixiang Yan - Faculty CV.docx` (not tracked by Git)
+- [Portrait](profile.png)
 
-## Files
+## Next step
 
-\`index.html\` and \`styles.css\` provide the academic homepage. \`agentivism/\` contains the theory companion page. \`sitemap.xml\` lists both public URLs.
+Publish changes from the `main` branch to the existing GitHub Pages site and verify the live homepage and companion page.

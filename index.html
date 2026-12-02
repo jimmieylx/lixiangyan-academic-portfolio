@@ -3,310 +3,249 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Lixiang Yan | Academic Portfolio</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23660874'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-family='Georgia' font-size='68' fill='white'%3EY%3C/text%3E%3C/svg%3E" />
+    <title>Lixiang Yan | AI in Education and Learning Analytics</title>
     <meta
       name="description"
-      content="Academic portfolio for Dr. Lixiang Yan, Assistant Professor at the Institute for Artificial Intelligence in Education, Tsinghua University."
+      content="Lixiang Yan is an Assistant Professor at Tsinghua University researching AI in education, human-AI collaboration, and learning analytics."
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Lixiang Yan home">Lixiang Yan</a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#research">Research</a>
-        <a href="agentivism/">Agentivism</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="header-action" href="mailto:lixiangyan@mail.tsinghua.edu.cn">Email</a>
+      <div class="header-inner shell">
+        <a class="wordmark" href="#top" aria-label="Lixiang Yan, home">Lixiang Yan<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          Menu <span aria-hidden="true">+</span>
+        </button>
+        <nav id="primary-navigation" class="nav" aria-label="Primary navigation">
+          <a href="#research">Research</a>
+          <a href="agentivism/">Agentivism</a>
+          <a href="#projects">Funding</a>
+          <a href="#publications">Publications</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#service">Service</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <main id="top">
-      <section class="hero section-shell" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="institution">Institute for Artificial Intelligence in Education</p>
-          <h1 id="hero-title">Lixiang Yan</h1>
-          <p class="role">
-            Assistant Professor<br />
-            Tsinghua University
-          </p>
-          <p class="hero-summary">
-            Dr. Yan studies how artificial intelligence, educational technology, and learning analytics can support authentic learning and teaching scenarios through human-centered, data-informed design.
-          </p>
-          <div class="hero-actions" aria-label="Profile actions">
-            <a class="button button-primary" href="mailto:lixiangyan@mail.tsinghua.edu.cn">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M4 6h16v12H4z" />
-                <path d="m4 7 8 6 8-6" />
-              </svg>
-              Contact
-            </a>
-            <a class="button button-secondary" href="Lixiang%20Yan%20-%20Faculty%20CV.pdf">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M12 3v12" />
-                <path d="m7 10 5 5 5-5" />
-                <path d="M5 21h14" />
-              </svg>
-              Download CV
+    <main id="main">
+      <section id="top" class="intro shell" aria-labelledby="intro-title">
+        <h1 id="intro-title">Lixiang Yan<span>.</span></h1>
+        <div class="intro-body">
+          <div class="intro-copy">
+            <p class="position">Assistant Professor<br />Tsinghua University</p>
+            <p>Institute for Artificial Intelligence in Education<br />School of Education</p>
+            <p class="intro-summary">I study how AI and learning analytics can help people learn, collaborate, and reflect.</p>
+            <a class="primary-link" href="Lixiang%20Yan%20-%20Faculty%20CV.pdf">
+              Download CV <span aria-hidden="true">↗</span>
             </a>
           </div>
+          <figure class="portrait">
+            <img src="profile.png" alt="Portrait of Lixiang Yan" width="832" height="1109" />
+          </figure>
         </div>
-
-        <div class="portrait-panel">
-          <img src="profile.png" alt="Portrait of Dr. Lixiang Yan" />
-        </div>
-
-        <aside class="focus-panel" aria-label="Research focus">
-          <h2>Research Focus</h2>
-          <ul>
-            <li>
-              <span class="line-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 8 12 3l9 5-9 5z" /><path d="M7 11v5c2 2 8 2 10 0v-5" /></svg>
-              </span>
-              AI in Education
-            </li>
-            <li>
-              <span class="line-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 4v16" /><path d="M6 8a3 3 0 1 0 0 6" /><path d="M18 8a3 3 0 1 1 0 6" /><path d="M9 6h6" /><path d="M9 18h6" /></svg>
-              </span>
-              Generative AI
-            </li>
-            <li>
-              <span class="line-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M5 19V9" /><path d="M12 19V5" /><path d="M19 19v-8" /><path d="M3 19h18" /><path d="m15 7 4-4 2 2" /></svg>
-              </span>
-              Multimodal Learning Analytics
-            </li>
-            <li>
-              <span class="line-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M3 20c1-4 9-4 10 0" /><path d="M13 19c1-3 7-3 8 0" /></svg>
-              </span>
-              Human-AI Collaboration
-            </li>
-          </ul>
-        </aside>
       </section>
 
-      <section id="research" class="section-shell research-grid" aria-labelledby="research-title">
-        <div class="section-heading">
-          <span>01</span>
-          <h2 id="research-title">Research Areas</h2>
+      <section id="research" class="section shell" aria-labelledby="research-title">
+        <div class="section-intro">
+          <h2 id="research-title">Research</h2>
+          <p>My work connects artificial intelligence, educational technology, and learning analytics to understand and support learning in real settings.</p>
         </div>
-        <article class="research-card agentivism-feature">
-          <div class="agentivism-feature-kicker">Featured learning theory · 2026</div>
-          <h3>Agentivism: A Learning Theory for the Age of Artificial Intelligence</h3>
-          <p>How does AI-assisted performance become lasting human learning? Explore four interrelated mechanisms, six testable propositions and their implications for the future of education.</p>
-          <a class="agentivism-feature-link" href="agentivism/">Explore Agentivism <span aria-hidden="true">↗</span></a>
+        <article class="theory-feature">
+          <h3>Agentivism: a learning theory for the age of artificial intelligence</h3>
+          <div>
+            <p>Explore the four mechanisms and six testable propositions proposed in this learning theory.</p>
+            <a href="agentivism/">Explore Agentivism <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
-        <article class="research-card">
-          <h3>AI in Education</h3>
-          <p>
-            Dr. Yan investigates how AI, data analytics, and human-computer interaction can provide insightful support for learning and teaching in real settings.
-          </p>
-        </article>
-        <article class="research-card">
-          <h3>Multimodal Learning Analytics</h3>
-          <p>
-            His work uses positioning, audio, physiological, and other multimodal data to reveal behavioral patterns, temporal dynamics, and interaction mechanisms in collaborative learning.
-          </p>
-        </article>
-        <article class="research-card">
-          <h3>Generative AI for Learning</h3>
-          <p>
-            His research examines the opportunities, challenges, model issues, ethical considerations, and assessment implications of generative AI as a learning technology.
-          </p>
-        </article>
+        <div class="research-list">
+          <article>
+            <h3>Human-AI learning</h3>
+            <p>I examine how generative AI and educational agents shape collaboration, agency, and learning.</p>
+          </article>
+          <article>
+            <h3>Multimodal learning analytics</h3>
+            <p>I use spatial, audio, and physiological data to study interaction and regulation in collaborative learning.</p>
+          </article>
+          <article>
+            <h3>AI literacy and assessment</h3>
+            <p>I explore how learners understand and use generative AI, and how these capabilities can be assessed and developed.</p>
+          </article>
+        </div>
       </section>
 
-      <section id="publications" class="section-shell split-section" aria-labelledby="publications-title">
-        <div class="section-heading">
-          <span>02</span>
-          <h2 id="publications-title">Selected Publications</h2>
+      <section id="projects" class="funding-section" aria-labelledby="projects-title">
+        <div class="shell section">
+          <div class="section-intro">
+            <h2 id="projects-title">Funding and projects</h2>
+            <p>Research funding spans human-AI collaboration, learning analytics, and AI literacy. Amounts are project funding; my role is shown for each project.</p>
+          </div>
+
+          <div class="featured-projects">
+            <article class="featured-project">
+              <p class="project-period">2027–2029</p>
+              <h3>Regulatory Mechanisms of Artificial Agency in Human-AI Collaborative Learning</h3>
+              <p>Young Scientists Fund, National Natural Science Foundation of China</p>
+              <p class="project-details"><span>Principal Investigator</span><strong>CNY 300,000</strong></p>
+            </article>
+            <article class="featured-project">
+              <p class="project-period">2025–2028</p>
+              <h3>Key Technologies and Breakthroughs in Multimodal Learning Analytics and Generative AI-Enabled Education</h3>
+              <p>Excellent Young Scientists Fund (Overseas), National Natural Science Foundation of China</p>
+              <p class="project-details"><span>Principal Investigator</span><strong>CNY 1,000,000</strong></p>
+            </article>
+          </div>
+
+          <div class="project-list">
+            <article class="project-row">
+              <p class="project-period">2026–2027</p>
+              <div><h3>AI Learning Companion-Supported Theory-Practice Integrated Learning Model</h3><p>Industry-commissioned research</p><p class="project-details"><span>Principal Investigator</span><strong>CNY 300,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2025–2026</p>
+              <div><h3>Learning Models Based on “Zhongwu Lingjing”</h3><p>Industry-commissioned research on a logistics vocational education model</p><p class="project-details"><span>Principal Investigator</span><strong>CNY 300,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2024–2027</p>
+              <div><h3>Assessments for writing with generative artificial intelligence</h3><p>Australian Research Council</p><p class="project-details"><span>Core Project Member</span><strong>A$700,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2024–2025</p>
+              <div><h3>Evaluating and Cultivating Generative AI Literacy in Computer Science Education</h3><p>FIT Early Career Researcher Seed Grant, Monash University</p><p class="project-details"><span>Principal Investigator</span><strong>A$23,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2024–2025</p>
+              <div><h3>Augmenting Learning Analytics Dashboard with Interactive AI Agents</h3><p>OpenAI Research Grant, OpenAI</p><p class="project-details"><span>Principal Investigator</span><strong>US$18,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2023–2024</p>
+              <div><h3>Empowering Indigenous Language Learning through Co-created Knowledge Graph</h3><p>Monash Data Futures Institute</p><p class="project-details"><span>Chief Investigator</span><strong>A$32,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2022–2023</p>
+              <div><h3>Clatics: Real-time Classroom Analytics</h3><p>Monash Generator Accelerator Program, Monash University</p><p class="project-details"><span>Principal Investigator</span><strong>A$10,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2021–2024</p>
+              <div><h3>Human-centred Teamwork Analytics</h3><p>Australian Research Council</p><p class="project-details"><span>Core Project Member</span><strong>A$240,000</strong></p></div>
+            </article>
+            <article class="project-row">
+              <p class="project-period">2021–2022</p>
+              <div><h3>Researching Digital Citizenship in Asia-Pacific</h3><p>UNESCO Grant</p><p class="project-details"><span>Core Project Member</span><strong>A$39,000</strong></p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications" class="section shell" aria-labelledby="publications-title">
+        <div class="section-intro">
+          <h2 id="publications-title">Selected publications</h2>
+          <p>Research on learning with AI, collaborative learning, and evidence-based feedback.</p>
         </div>
         <div class="publication-list">
           <article class="publication">
-            <span class="pub-year">2026</span>
-            <div class="pub-body">
-              <h3><a href="agentivism/">Agentivism: a learning theory for the age of artificial intelligence.</a></h3>
-              <p class="journal"><strong>Computers and Education: Artificial Intelligence</strong> <a href="https://doi.org/10.1016/j.caeai.2026.100684" target="_blank" rel="noopener noreferrer">Published article ↗</a></p>
-            </div>
+            <p class="publication-year">2026</p>
+            <div><h3><a href="https://doi.org/10.1016/j.caeai.2026.100684">Agentivism: a learning theory for the age of artificial intelligence</a></h3><p>Computers and Education: Artificial Intelligence</p></div>
           </article>
           <article class="publication">
-            <span class="pub-year">2024</span>
-            <div class="pub-body">
-              <h3>
-                <a href="https://doi.org/10.1038/s41562-024-02004-5" target="_blank" rel="noopener noreferrer">
-                  Promises and challenges of generative artificial intelligence for human learning.
-                </a>
-              </h3>
-              <p class="journal">
-                <strong>Nature Human Behaviour</strong>
-                <span class="pub-tag"><span aria-hidden="true">🔥</span> ESI Hot Paper</span>
-                <span class="pub-tag"><span aria-hidden="true">🏆</span> Top Cited Paper</span>
-              </p>
-            </div>
+            <p class="publication-year">2025</p>
+            <div><h3><a href="https://doi.org/10.1038/s44159-025-00467-5">Distinguishing performance gains from learning when using generative AI</a></h3><p>Nature Reviews Psychology</p></div>
           </article>
           <article class="publication">
-            <span class="pub-year">2023</span>
-            <div class="pub-body">
-              <h3>
-                <a href="https://doi.org/10.1111/bjet.13370" target="_blank" rel="noopener noreferrer">
-                  Practical and ethical challenges of large language models in education: A systematic scoping review.
-                </a>
-              </h3>
-              <p class="journal">
-                <strong>British Journal of Educational Technology</strong>
-                <span class="pub-tag"><span aria-hidden="true">🔥</span> ESI Hot Paper</span>
-                <span class="pub-tag"><span aria-hidden="true">🏆</span> Top Cited Paper</span>
-              </p>
-            </div>
+            <p class="publication-year">2025</p>
+            <div><h3><a href="https://doi.org/10.1016/j.compedu.2025.105322">The effects of generative AI agents and scaffolding on enhancing students’ comprehension of visual learning analytics</a></h3><p>Computers &amp; Education</p></div>
           </article>
           <article class="publication">
-            <span class="pub-year">2025</span>
-            <div class="pub-body">
-              <h3>
-                <a href="https://doi.org/10.1038/s44159-025-00467-5" target="_blank" rel="noopener noreferrer">
-                  Distinguishing performance gains from learning when using generative AI.
-                </a>
-              </h3>
-              <p class="journal"><strong>Nature Reviews Psychology</strong></p>
-            </div>
+            <p class="publication-year">2025</p>
+            <div><h3><a href="https://doi.org/10.1016/j.caeai.2025.100436">GLAT: The generative AI literacy assessment test</a></h3><p>Computers and Education: Artificial Intelligence</p></div>
           </article>
           <article class="publication">
-            <span class="pub-year">2025</span>
-            <div class="pub-body">
-              <h3>
-                <a href="https://doi.org/10.1016/j.compedu.2025.105322" target="_blank" rel="noopener noreferrer">
-                  The effects of generative AI agents and scaffolding on enhancing students' comprehension of visual learning analytics.
-                </a>
-              </h3>
-              <p class="journal"><strong>Computers & Education</strong></p>
-            </div>
+            <p class="publication-year">2024</p>
+            <div><h3><a href="https://doi.org/10.1038/s41562-024-02004-5">Promises and challenges of generative artificial intelligence for human learning</a></h3><p>Nature Human Behaviour</p></div>
           </article>
           <article class="publication">
-            <span class="pub-year">2024</span>
-            <div class="pub-body">
-              <h3>
-                <a href="https://doi.org/10.1111/bjet.13498" target="_blank" rel="noopener noreferrer">
-                  Evidence-based multimodal learning analytics for feedback and reflection in collaborative learning.
-                </a>
-              </h3>
-              <p class="journal"><strong>British Journal of Educational Technology</strong></p>
-            </div>
+            <p class="publication-year">2024</p>
+            <div><h3><a href="https://doi.org/10.1111/bjet.13498">Evidence-based multimodal learning analytics for feedback and reflection in collaborative learning</a></h3><p>British Journal of Educational Technology</p></div>
+          </article>
+          <article class="publication">
+            <p class="publication-year">2023</p>
+            <div><h3><a href="https://doi.org/10.1111/bjet.13370">Practical and ethical challenges of large language models in education: A systematic scoping review</a></h3><p>British Journal of Educational Technology</p></div>
           </article>
         </div>
       </section>
 
-      <section id="projects" class="section-shell projects-section" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <span>03</span>
-          <h2 id="projects-title">Research Projects</h2>
+      <section id="teaching" class="section shell teaching-section" aria-labelledby="teaching-title">
+        <div class="section-intro">
+          <h2 id="teaching-title">Teaching and talks</h2>
+          <p>Teaching and conversations on the changing relationship between AI and learning.</p>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <time>2026-2027</time>
-            <div class="project-content">
-              <h3>AI Learning Companion-Supported Theory-Practice Integrated Learning Model</h3>
-              <p>Industry-commissioned research on AI learning companions for theory-practice integrated learning.</p>
-              <div class="project-meta">
-                <span class="project-role">Principal Investigator</span>
-                <span class="project-amount">RMB 300,000</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <time>2025-2026</time>
-            <div class="project-content">
-              <h3>Learning Models Based on "Zhongwu Lingjing"</h3>
-              <p>Research on learning models supported by a large AI model for logistics vocational education.</p>
-              <div class="project-meta">
-                <span class="project-role">Principal Investigator</span>
-                <span class="project-amount">RMB 300,000</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <time>2024-2025</time>
-            <div class="project-content">
-              <h3>Evaluating and Cultivating Generative AI Literacy in Computer Science Education</h3>
-              <p>FIT Early Career Researcher Seed Grant at Monash University focused on generative AI literacy.</p>
-              <div class="project-meta">
-                <span class="project-role">Principal Investigator</span>
-                <span class="project-amount">A$23,000</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <time>2024-2025</time>
-            <div class="project-content">
-              <h3>Augmenting Learning Analytics Dashboard with Interactive AI Agents</h3>
-              <p>OpenAI Research Grant examining interactive AI agents for learning analytics dashboards.</p>
-              <div class="project-meta">
-                <span class="project-role">Principal Investigator</span>
-                <span class="project-amount">US$18,000</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <time>2023-2024</time>
-            <div class="project-content">
-              <h3>Empowering Indigenous Language Learning through Co-created Knowledge Graph</h3>
-              <p>Monash Data Futures Institute project on co-created knowledge graphs for Indigenous language learning.</p>
-              <div class="project-meta">
-                <span class="project-role">Chief Investigator</span>
-                <span class="project-amount">A$32,000</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="awards" class="section-shell awards-grid" aria-labelledby="awards-title">
-        <div class="section-heading">
-          <span>04</span>
-          <h2 id="awards-title">Awards & Service</h2>
-        </div>
-        <article>
-          <h3>Awards and Honors</h3>
-          <ul class="clean-list">
-            <li>Best Paper Award Nomination, LAK'25, 2025.</li>
-            <li>Wiley Top Cited Article, British Journal of Educational Technology, 2023-2024.</li>
-            <li>Best Paper Award Nomination, LAK'24, 2024 (2 papers).</li>
-            <li>Best Paper Award Nomination, AIED'23, 2023.</li>
-            <li>Best Paper Award, LAK'22, 2022.</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Editorial and Academic Service</h3>
-          <ul class="clean-list">
-            <li>Editor (Arbitration and Triage), British Journal of Educational Technology, 2026-present.</li>
-            <li>Guest Editor, British Journal of Educational Technology, 2024-present.</li>
-            <li>Guest Editor, Journal of Learning Analytics, 2024-present.</li>
-            <li>Workshop Organizer, International Learning Analytics and Knowledge Conference, 2024-present.</li>
-            <li>Primary Summit Organizer, Adaptive Skills and Knowledge for the Age of AI Melbourne Summit, 2024.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="contact" class="contact-band" aria-labelledby="contact-title">
-        <div class="section-shell contact-inner">
+        <div class="teaching-columns">
           <div>
-            <h2 id="contact-title">Contact</h2>
-            <p>Dr. Yan welcomes scholarly collaboration around AI in education, learning analytics, and human-AI learning systems.</p>
+            <h3>Courses</h3>
+            <ul class="text-list">
+              <li>Educational Big Data and Learning Analytics</li>
+              <li>Media Learning and Human-Computer Interaction</li>
+            </ul>
           </div>
+          <div>
+            <h3>Selected invited talks</h3>
+            <ul class="text-list">
+              <li>Agentivism: Rethinking Learning When AI Becomes an Agentic Teammate. HAI-Agency Workshop at AIED, 2026.</li>
+              <li>From School AI Readiness to Student AI Literacy: A National Multilevel Analysis in Vocational Education. OECD Digital Education Conference, 2026.</li>
+              <li>From Tools to Thinking Partners: AI Literacy in Human-AI Collaboration. Peking University, 2025.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="service" class="section shell service-section" aria-labelledby="service-title">
+        <div class="section-intro">
+          <h2 id="service-title">Service and recognition</h2>
+          <p>Contributing to the learning analytics and AI in education research communities.</p>
+        </div>
+        <div class="teaching-columns">
+          <div>
+            <h3>Professional service</h3>
+            <ul class="text-list">
+              <li>Arbitration and Triage Editor, British Journal of Educational Technology, 2026–present.</li>
+              <li>Guest Editor, British Journal of Educational Technology, 2026–present.</li>
+              <li>Member-at-Large, Society for Learning Analytics Research, 2026–present.</li>
+              <li>Co-Chair, PIP Track, International Conference on Artificial Intelligence in Education, 2025–2026.</li>
+              <li>Early Career Researcher Editorial Board Member, British Journal of Educational Technology, 2024–present.</li>
+              <li>Workshop Organizer, Learning Analytics and Knowledge Conference, 2024–present.</li>
+            </ul>
+          </div>
+          <div id="awards">
+            <h3>Fellowships and awards</h3>
+            <ul class="text-list">
+              <li>Tin Ka Ping Visiting Fellow, The University of Hong Kong, 2026.</li>
+              <li>National High-Level Young Talent Program, 2025.</li>
+              <li>Best Paper Award Nomination, LAK, 2025.</li>
+              <li>Wiley Top Cited Article, British Journal of Educational Technology, 2023–2024.</li>
+              <li>Best Paper Award Nomination, LAK, 2024 (two papers).</li>
+              <li>Best Paper Award, LAK, 2022.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <div class="shell contact-inner">
+          <div><h2 id="contact-title">Let’s connect.</h2><p>For research collaborations and enquiries, please get in touch.</p></div>
           <address>
             <a href="mailto:lixiangyan@mail.tsinghua.edu.cn">lixiangyan@mail.tsinghua.edu.cn</a>
-            <a href="https://www.linkedin.com/in/jimmieyan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.ioe.tsinghua.edu.cn/info/1131/3718.htm" target="_blank" rel="noopener noreferrer">Tsinghua profile</a>
+            <a href="https://www.linkedin.com/in/jimmieyan/">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.ioe.tsinghua.edu.cn/info/1131/3718.htm">Tsinghua profile <span aria-hidden="true">↗</span></a>
             <span>Beijing, China</span>
           </address>
         </div>
       </section>
     </main>
-
-    <script src="script.js"></script>
+    <footer class="site-footer"><div class="shell"><span> Lixiang Yan</span><a href="#top">Back to top ↑</a></div></footer>
   </body>
 </html>
